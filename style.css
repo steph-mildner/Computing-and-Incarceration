@@ -1,0 +1,30 @@
+body {
+    background-color: #f4d7d7;
+}
+ h1 {
+        color:#f7dcb3;
+        font-size: 46pt;
+    }
+    header, footer{
+        background-color: #461039;
+        color:#f6debb;
+        padding:9px;
+        text-align: center;
+    }
+    main{
+        background-color: #8e758e;
+        padding: 20px;
+        color:#561450;
+    }
+    nav a, nav a:visited {
+   color: #fffefe;
+   background-color: #64a1b9;
+   text-decoration: none;             /* no underline */
+   padding:10px;
+   
+}
+nav{text-align: center;}
+nav{font-size: larger;}
+nav a:hover {
+    background-color: #97e5f0;
+}
